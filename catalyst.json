@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": [
+      "echo_shield_zoho_1_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}
+

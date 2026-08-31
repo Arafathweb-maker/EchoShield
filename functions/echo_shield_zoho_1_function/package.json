@@ -1,0 +1,9 @@
+{
+	"name": "echo_shield_zoho_1_function",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "Arafath",
+	"dependencies": {
+		"zcatalyst-sdk-node": "latest"
+	}
+}

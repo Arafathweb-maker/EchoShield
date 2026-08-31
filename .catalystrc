@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "53669000000020001",
+      "name": "EchoShield-zoho1",
+      "domain": {
+        "id": "50044165685",
+        "name": "echoshield-zoho1-60076696939.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60076696939",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
